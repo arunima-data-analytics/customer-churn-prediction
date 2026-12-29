@@ -82,3 +82,19 @@ The balanced Logistic Regression model achieved the highest churn recall, while 
 This is an independent portfolio project developed to demonstrate practical skills in data analysis, statistical testing, machine learning and business interpretation.
 
 **Areas of Interest:** Data Analytics | Statistical Analysis | Predictive Modelling | Customer Analytics
+## Project Visualizations
+
+### 1. Churn Rate by Contract
+![Churn by Contract](churn_by_contract.png)
+
+### 2. Churn Rate by Internet Service
+![Churn by Internet Service](churn_by_internet_service.png)
+
+### 3. Tenure by Churn Status
+![Tenure by Churn](tenure_by_churn.png)
+
+### 4. ROC Curve Comparison
+![ROC Curve](roc_curve_comparison.png)
+
+### 5. Feature Importance
+![Feature Importance](feature_importance.png)
